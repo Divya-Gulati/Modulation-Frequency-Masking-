@@ -1,1 +1,1 @@
-Codes for generating figures for the paper titled, 'Slow-varying normalization explains auditory steady-state masking effects in human EEG'. Data for running these codes can be found on https://osf.io/b35km/
+Codes for generating figures for the paper titled, 'Slow-varying normalization explains auditory steady-state masking interactions in human EEG'. Data for running these codes can be found on https://osf.io/b35km/
